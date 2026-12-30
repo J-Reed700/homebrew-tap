@@ -1,3 +1,4 @@
 {
-  "lattice": "corpus"
+  "corpus": "sourcework",
+  "lattice": "sourcework"
 }

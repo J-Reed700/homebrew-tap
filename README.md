@@ -1,10 +1,10 @@
-# Homebrew Tap for Corpus
+# Homebrew Tap for Sourcework
 
-Install [Corpus](https://github.com/J-Reed700/corpus) on macOS (Apple Silicon, macOS 13.3+):
+Install [Sourcework](https://github.com/J-Reed700/sourcework) on macOS (Apple Silicon, macOS 13.3+):
 
 ```bash
 brew tap j-reed700/tap
-brew install --cask j-reed700/tap/corpus
+brew install --cask j-reed700/tap/sourcework
 ```
 
 If Homebrew prompts about trusting a third-party tap, run `brew trust j-reed700/tap` first.
@@ -12,7 +12,7 @@ If Homebrew prompts about trusting a third-party tap, run `brew trust j-reed700/
 To upgrade later:
 
 ```bash
-brew upgrade --cask j-reed700/tap/corpus
+brew upgrade --cask j-reed700/tap/sourcework
 ```
 
-Corpus used to be called Lattice. If you installed `lattice` from this tap, `brew update && brew upgrade` moves you to `corpus`. Release 19 still installs as `Lattice.app`; later releases install as `Corpus.app`. Your library stays where it is.
+Sourcework used to be called Lattice, and briefly Corpus. If you installed `lattice` or `corpus` from this tap, `brew update && brew upgrade` moves you to `sourcework`. Release 19 still installs as `Lattice.app`; later releases install as `Sourcework.app`. Your library stays where it is.
