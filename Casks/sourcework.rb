@@ -21,16 +21,27 @@ cask "sourcework" do
   # Release 19 was built before the rename, so it still installs as Lattice.app.
   app "Lattice.app"
 
+  # Notes mirrored as Markdown in ~/Sourcework are the user's own files, so they stay.
+  # The tech.lattice.app folders are where release 19 keeps its data.
   zap trash: [
+    "~/.cache/sourcework",
+    "~/.sourcework",
+    "~/Library/Application Support/sourcework",
     "~/Library/Application Support/tech.lattice.app",
+    "~/Library/Application Support/tech.sourcework.desktop",
+    "~/Library/Caches/sourcework",
     "~/Library/Caches/tech.lattice.app",
+    "~/Library/Caches/tech.sourcework.desktop",
     "~/Library/Preferences/tech.lattice.app.plist",
+    "~/Library/Preferences/tech.sourcework.desktop.plist",
     "~/Library/Saved Application State/tech.lattice.app.savedState",
+    "~/Library/Saved Application State/tech.sourcework.desktop.savedState",
+    "~/Library/WebKit/tech.lattice.app",
+    "~/Library/WebKit/tech.sourcework.desktop",
   ]
 
   caveats <<~EOS
     Sourcework is not signed or notarized yet. On first launch, if macOS blocks it,
-    open System Settings -> Privacy & Security and click "Open Anyway"
-    (or install with `brew install --cask --no-quarantine j-reed700/tap/sourcework`).
+    open System Settings -> Privacy & Security and click "Open Anyway".
   EOS
 end
