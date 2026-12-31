@@ -1,8 +1,8 @@
 cask "sourcework" do
-  version "1.0.0,19"
-  sha256 "44a7d181bdcd69259271ee42507cf084612581322f5e4a2c328ca7171b2a904a"
+  version "1.0.0,54"
+  sha256 "7bc84db818af88797cf36bd402e46f388e48c208b0254a1ba137539b25190439"
 
-  url "https://github.com/J-Reed700/sourcework/releases/download/app/v#{version.csv.first}-r#{version.csv.second}/Lattice_#{version.csv.first}_aarch64.dmg"
+  url "https://github.com/J-Reed700/sourcework/releases/download/app/v#{version.csv.first}-r#{version.csv.second}/Sourcework_#{version.csv.first}_aarch64.dmg"
   name "Sourcework"
   desc "Local-first AI knowledge base, Git reviewer, and study workbench"
   homepage "https://github.com/J-Reed700/sourcework"
@@ -18,8 +18,7 @@ cask "sourcework" do
   depends_on arch: :arm64
   depends_on macos: :ventura
 
-  # Release 19 was built before the rename, so it still installs as Lattice.app.
-  app "Lattice.app"
+  app "Sourcework.app"
 
   # Notes mirrored as Markdown in ~/Sourcework are the user's own files, so they stay.
   # The tech.lattice.app folders are where release 19 keeps its data.
